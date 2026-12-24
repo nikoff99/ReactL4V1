@@ -1,0 +1,124 @@
+.todo-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.todo-item {
+    width: 100%;
+    padding: 17px;
+    box-sizing: border-box;
+    background-color: #1e1e2f;
+    border: 1px solid #41415a;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: 0.2s;
+}
+
+.todo-item:hover {
+    border-color: #39a96b;
+}
+
+.todo-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.todo-check {
+    width: 22px;
+    height: 22px;
+    border: 2px solid #88889e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    cursor: pointer;
+}
+
+.completed {
+    background-color: #44c43d;
+    border-color: #39a96b;
+}
+
+.todo-title {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.delete-icon {
+    font-size: 24px;
+    cursor: pointer;
+    opacity: 0.9;
+    transition: 0.2s;
+    background-color: rgb(255, 255, 255);
+    border-radius: 24px;
+    width: 40px;
+    padding-left: 7px;
+}
+
+.delete-icon:hover {
+    opacity: 1;
+    transform: scale(1.15);
+}
+
+
+#confirming_Section {
+    display: none;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #252538;
+    border: 1px solid #41415a;
+    border-radius: 14px;
+    padding: 22px;
+    width: 320px;
+    text-align: center;
+    z-index: 1000;
+}
+
+#confirming_Section h2 {
+    color: #eeeeF5;
+    font-size: 19px;
+    margin: 0 0 22px;
+    line-height: 1.5;
+}
+
+#buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+#buttons button {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#yes {
+    background: #b83b4b;
+    color: white;
+}
+
+#yes:hover {
+    background: #d34b5b;
+}
+
+#no {
+    background: #41415a;
+    color: #eeeeF5;
+}
+
+#no:hover {
+    background: #555572;
+}
